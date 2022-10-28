@@ -1,4 +1,3 @@
-# Compose Camp 2022 for Beginner Wiki
 기술적인 부분을 보다 자세하게 안내드리기 위한 Compose Camp의 위키 페이지입니다.🎉  
 우측 목차를 활용하시면 원하는 정보를 보다 빠르게 확인하실 수 있습니다.
 
