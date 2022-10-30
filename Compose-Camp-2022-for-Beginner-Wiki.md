@@ -1,5 +1,4 @@
-
-깃허브 사용 및 각종 오류 대처에 보다 자세히 안내드리기 위한 Compose Camp의 위키 페이지입니다.🎉  
+기술적인 부분을 보다 자세하게 안내드리기 위한 Compose Camp의 위키 페이지입니다.🎉  
 우측 목차를 활용하시면 원하는 정보를 보다 빠르게 확인하실 수 있습니다.
 
 ## 1. Github 활용방법 ⚙️ 
@@ -28,9 +27,9 @@
 3. 주어진 양식에 맞춰 본인이 궁금하거나 질문하고 싶은 내용을 기입하고 라벨을 추가하여 제출!
 ![](https://i.imgur.com/9lETnN2.png)
 
-### 1.4. Pull Request로 코드랩 수료 제출하기
-(TBD)
-모든 코드랩 과정 및 push가 완료 후 "main" 브랜치로 Pull Request를 작성해 제출해주세요!
+### 1.4. (중요) Pull Request로 코드랩 수료 제출하기
+모든 코드랩 과정 및 push가 완료 후 "main" 브랜치로 Pull Request를 작성해 제출해주세요!  
+Pull Request를 진행해주셔야 원활한 코드랩 수료 여부를 확인할 수 있습니다.
 
 ## 2. Android 개발 과정
 ### 2.1. Kotlin & Compose 버전 확인
@@ -40,13 +39,10 @@ Perferences -> Languages & Frameworks -> Kotlin
 ![](https://i.imgur.com/wxtOnqX.png)
 
 2. Compose 버전 확인
-(TBD)
-
-
-### 2.2. Compose 버전 최신화
-1. 앱 또는 모듈의 build.gradle 파일에 들어갑니다.
+- 앱 또는 모듈의 build.gradle 파일에 들어갑니다.
 ![](https://i.imgur.com/XH9NIIM.png)  
-2. 다음과 같이 앱 또는 모듈의 build.gradle 파일에 필요한 아티팩트의 종속 항목을 추가합니다. 
+- 다음과 같이 앱 또는 모듈의 build.gradle 파일에서 버전들을 확인할 수 있습니다.
+- 만일 Compose가 1.2 미만의 버전일 경우 다음을 참고하여 변경 후 우측 상단에 'Sync now' 버튼을 눌러 설정을 완료해주세요!
  ```
 android {
     buildFeatures {
@@ -65,4 +61,8 @@ android {
 
 
 ## 3. FAQ
-상시 추가 예정 (TBD)
+**Q1. 수료 기준이 어떻게 되나요?**
+신청하신 캠핑 트래킹 코스를 12월 9일까지 완료 및 Github에 PR을 올리시면 됩니다. 다만, 코드 복사/붙여넣기 및 기타 부정행위 등으로 코스를 진행할 경우 수료 인정은 불가합니다.
+
+**Q2. 궁금한게 있지만 어디에 질문을 해야할지 모르겠어요.**
+Github의 'Issue'탭 또는 카카오톡 단체톡방에 문의해주시면 안내드리겠습니다 😁
