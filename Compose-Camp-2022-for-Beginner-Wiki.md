@@ -29,7 +29,9 @@
 
 ### 1.4. (중요) Pull Request로 코드랩 수료 제출하기
 모든 코드랩 과정 및 push가 완료 후 "main" 브랜치로 Pull Request를 작성해 제출해주세요!  
-Pull Request를 진행해주셔야 원활한 코드랩 수료 여부를 확인할 수 있습니다.
+Pull Request를 진행 후 추후에 작성할 수료 폼에 링크를 넣어주셔야 원활한 코드랩 수료 여부를 확인할 수 있습니다.
+![]()
+
 
 ## 2. Android 개발 과정
 ### 2.1. Kotlin & Compose 버전 확인
