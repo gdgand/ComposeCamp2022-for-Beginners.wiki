@@ -31,7 +31,8 @@
 ### 1.4. (중요) Pull Request로 코드랩 수료 제출하기
 모든 코드랩 과정 및 push가 완료 후 "main" 브랜치로 Pull Request를 작성해 제출해주세요!  
 Pull Request를 진행 후 추후에 작성할 수료 폼에 링크를 넣어주셔야 원활한 코드랩 수료 여부를 확인할 수 있습니다.
-체크✔ baseRepository : gdgand/ComposeCamp2022-for-Beginner , base: main 확인하기!!
+
+✅baseRepository : gdgand/ComposeCamp2022-for-Beginner , base: main 확인하기!!
 
 1. 모든 주차를 완료하면 gdgand/ComposeCamp2022-for-Beginners로 이동하여 Pull Request >'Create Pull Request'클릭! 
 ![](https://ifh.cc/g/BQzP6y.png)
