@@ -20,7 +20,7 @@
 5. **(필수) 코드랩 수료 확인을 위해 직접 진행한 코드의 commit 히스토리를 꼭 남겨주세요!!**
 
 ### 1.3. Issue 탭을 활용한 질문방법
-1. 질문하고 싶은 내용과 같은 질문이 있는지 확인하기! 없다면 다음으로!
+1. 질문하고 싶은 내용과 같은 질문이 있는지 확인하기! 없다면 ⬇
 2. 아래 사진 처럼 gdgand/ComposeCamp2022-forBeginner 레포지토리의 Issue 탭으로 이동 후 'Issue' 버튼 클릭!
 ![](https://i.imgur.com/DwlcxKZ.png)
 3. 이동 후 주어진 "CampQuestions" 이름의 Issue 템플릿 사용을 위해 'Get Started' 버튼 클릭!
@@ -31,6 +31,7 @@
 ### 1.4. (중요) Pull Request로 코드랩 수료 제출하기
 모든 코드랩 과정 및 push가 완료 후 "main" 브랜치로 Pull Request를 작성해 제출해주세요!  
 Pull Request를 진행 후 추후에 작성할 수료 폼에 링크를 넣어주셔야 원활한 코드랩 수료 여부를 확인할 수 있습니다.
+✔ baseRepository : gdgand/ComposeCamp2022-for-Beginner , base: main 확인하기!!
 
 1. 모든 주차를 완료하면 gdgand/ComposeCamp2022-for-Beginners로 이동하여 Pull Request >'Create Pull Request'클릭! 
 ![](https://ifh.cc/g/BQzP6y.png)
