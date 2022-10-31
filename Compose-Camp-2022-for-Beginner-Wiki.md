@@ -20,11 +20,12 @@
 5. **(필수) 코드랩 수료 확인을 위해 직접 진행한 코드의 commit 히스토리를 꼭 남겨주세요!!**
 
 ### 1.3. Issue 탭을 활용한 질문방법
-1. 아래 사진 처럼 gdgand/ComposeCamp2022-forBeginner 레포지토리의 Issue 탭으로 이동 후 'Issue' 버튼 클릭!
+1. 질문하고 싶은 내용과 같은 질문이 있는지 확인하기!
+2. 아래 사진 처럼 gdgand/ComposeCamp2022-forBeginner 레포지토리의 Issue 탭으로 이동 후 'Issue' 버튼 클릭!
 ![](https://i.imgur.com/DwlcxKZ.png)
-2. 이동 후 주어진 "CampQuestions" 이름의 Issue 템플릿 사용을 위해 'Get Started' 버튼 클릭!
+3. 이동 후 주어진 "CampQuestions" 이름의 Issue 템플릿 사용을 위해 'Get Started' 버튼 클릭!
 ![](https://i.imgur.com/uA8dhee.png)
-3. 주어진 양식에 맞춰 본인이 궁금하거나 질문하고 싶은 내용을 기입하고 라벨을 추가하여 제출!
+4. 주어진 양식에 맞춰 본인이 궁금하거나 질문하고 싶은 내용을 기입하고 라벨을 추가하여 제출!
 ![](https://i.imgur.com/9lETnN2.png)
 
 ### 1.4. (중요) Pull Request로 코드랩 수료 제출하기
