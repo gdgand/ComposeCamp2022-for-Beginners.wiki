@@ -30,8 +30,12 @@
 ### 1.4. (중요) Pull Request로 코드랩 수료 제출하기
 모든 코드랩 과정 및 push가 완료 후 "main" 브랜치로 Pull Request를 작성해 제출해주세요!  
 Pull Request를 진행 후 추후에 작성할 수료 폼에 링크를 넣어주셔야 원활한 코드랩 수료 여부를 확인할 수 있습니다.
-![]()
-
+1. 모든 주차를 완료하면 gdgand/ComposeCamp2022-for-Beginners로 이동하여 Pull Request 탭의 'Create Pull Request' 버튼 클릭! 
+![](https://ifh.cc/g/BQzP6y.png)
+2. 미리 작성되어 있는 PUll Request 템플릿을 활용하여 수료 완료한 파트에 체크 표시 입력 후 다시 한번 'Create Pull Request' 버튼 클릭! 
+![](https://ifh.cc/g/KZT66c.jpg)
+3. 작성한 Pull Request 링크를 ComposeCamp 수료 폼에 기입 후 제출! (링크는 아래 그림 참고)
+![](https://ifh.cc/g/vogqLP.png)
 
 ## 2. Android 개발 과정
 ### 2.1. Kotlin & Compose 버전 확인
