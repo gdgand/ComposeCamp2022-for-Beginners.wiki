@@ -1,1 +1,3 @@
-Welcome to the ComposeCamp2022-for-Beginners wiki!
+##  🏕 Compose Camp 2022 비기너 코스의 위키 페이지에 오신 여러분 환영합니다!  
+> 해당 위키는 기술적인 부분 등을 보다 자세하게 안내드리기 위한 Compose Camp의 위키 페이지입니다.🎉  
+우측 목차를 활용하시면 원하는 정보를 보다 빠르게 확인하실 수 있습니다.
