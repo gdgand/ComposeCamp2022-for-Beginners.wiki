@@ -1,12 +1,10 @@
-
-## 2. Android 개발 과정
-### 2.1. Kotlin & Compose 버전 확인
+## 1. Kotlin & Compose 버전 확인
 1. Kotlin 버전 확인
 Perferences -> Languages & Frameworks -> Kotlin
 아래 사진 참고
 ![](https://i.imgur.com/wxtOnqX.png)
 
-2. Compose 버전 확인
+## 2. Compose 버전 확인
 - 앱 또는 모듈의 build.gradle 파일에 들어갑니다.
 ![](https://i.imgur.com/XH9NIIM.png)  
 - 다음과 같이 앱 또는 모듈의 build.gradle 파일에서 버전들을 확인할 수 있습니다.
