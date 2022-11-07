@@ -1,5 +1,4 @@
-## 1. Github 활용방법 ⚙️ 
-### 1.1 Repository fork 하기
+## 1. Repository fork 하기
 1. Github 로그인 후 위 사진처럼 ComposeCamp2022-for-Beginners 페이지 우측 상단에 Fork를 클릭!!
 ![](https://i.imgur.com/rQyQ7M1.png)
 #    
@@ -7,7 +6,7 @@
 ![](https://i.imgur.com/IVtvEDd.png)
 ###### fork 브랜치는 main 브랜치에 영향을 주지 않습니다. 마음껏 코드랩을 진행해보세요!
 
-### 1.2. 코드랩 진행사항 업데이트하기
+## 2. 코드랩 진행사항 업데이트하기
 1. Fork 브랜치를 로컬로 가져오기 위해서 Github 주소가 필요하기에, 아래 사진 등을 참고하여 주소를 복사합니다.
 ![](https://i.imgur.com/5e5vyzD.png)
 2. git clone을 이용해 fork한 개인 브랜치를 로컬로 다운받습니다.  
@@ -16,7 +15,7 @@
 4. 완성된 코드를 개인 fork 브랜치로 push하여 업데이트 합니다.
 5. **(필수) 코드랩 수료 확인을 위해 직접 진행한 코드의 commit 히스토리를 꼭 남겨주세요!!**
 
-### 1.3. Issue 탭을 활용한 질문방법
+## 3. Issue 탭을 활용한 질문방법
 1. 질문하고 싶은 내용과 같은 질문이 있는지 확인하기! 없다면 ⬇
 2. 아래 사진 처럼 gdgand/ComposeCamp2022-forBeginner 레포지토리의 Issue 탭으로 이동 후 'Issue' 버튼 클릭!
 ![](https://i.imgur.com/DwlcxKZ.png)
@@ -25,7 +24,7 @@
 4. 주어진 양식에 맞춰 본인이 궁금하거나 질문하고 싶은 내용을 기입하고 라벨을 추가하여 제출!
 ![](https://i.imgur.com/9lETnN2.png)
 
-### 1.4. (중요) Pull Request로 코드랩 수료 제출하기
+## 4. (중요) Pull Request로 코드랩 수료 제출하기
 모든 코드랩 과정 및 push가 완료 후 "main" 브랜치로 Pull Request를 작성해 제출해주세요!  
 Pull Request를 진행 후 추후에 작성할 수료 폼에 링크를 넣어주셔야 원활한 코드랩 수료 여부를 확인할 수 있습니다.
 
