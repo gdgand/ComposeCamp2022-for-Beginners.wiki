@@ -21,7 +21,7 @@
 ![](https://i.imgur.com/DwlcxKZ.png)
 3. 이동 후 주어진 "CampQuestions" 이름의 Issue 템플릿 사용을 위해 'Get Started' 버튼 클릭!
 ![](https://i.imgur.com/uA8dhee.png)
-4. 주어진 양식에 맞춰 본인이 궁금하거나 질문하고 싶은 내용을 기입하고 제출!
+4. 주어진 양식에 맞춰 본인이 궁금하거나 질문하고 싶은 내용을 기입하고 제출!  
 *Label은 캠프지기가 추가해드립니다.*
 ![image](https://user-images.githubusercontent.com/32217176/200854291-429b7c11-fd37-41ef-a99e-cd54bf2909f4.png)
 
