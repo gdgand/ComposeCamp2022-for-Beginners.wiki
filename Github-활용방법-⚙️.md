@@ -21,8 +21,9 @@
 ![](https://i.imgur.com/DwlcxKZ.png)
 3. 이동 후 주어진 "CampQuestions" 이름의 Issue 템플릿 사용을 위해 'Get Started' 버튼 클릭!
 ![](https://i.imgur.com/uA8dhee.png)
-4. 주어진 양식에 맞춰 본인이 궁금하거나 질문하고 싶은 내용을 기입하고 라벨을 추가하여 제출!
-![](https://i.imgur.com/9lETnN2.png)
+4. 주어진 양식에 맞춰 본인이 궁금하거나 질문하고 싶은 내용을 기입하고 제출!
+*Label은 캠프지기가 추가해드립니다.*
+![image](https://user-images.githubusercontent.com/32217176/200853600-edd5dc7e-3896-4113-9210-ef58a4f2a9e0.png)
 
 ## 4. (중요) Pull Request로 코드랩 수료 제출하기
 모든 코드랩 과정 및 push가 완료 후 "main" 브랜치로 Pull Request를 작성해 제출해주세요!  
